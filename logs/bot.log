@@ -1,0 +1,6 @@
+2026-05-21 23:14:05,156 - INFO - Creating order: BTCUSDT BUY MARKET
+2026-05-21 23:14:05,156 - INFO - Order Success: {'orderId': 123456, 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'price': None, 'status': 'FILLED', 'executedQty': 0.01, 'avgPrice': 'Market Price'}
+2026-05-21 23:14:16,542 - INFO - Creating order: BTCUSDT SELL LIMIT
+2026-05-21 23:14:16,543 - INFO - Order Success: {'orderId': 123456, 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': '65000', 'status': 'FILLED', 'executedQty': 0.01, 'avgPrice': '65000'}
+2026-05-21 23:14:35,425 - INFO - Creating order: BTCUSDT SELL LIMIT
+2026-05-21 23:14:35,426 - INFO - Order Success: {'orderId': 123456, 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': '65000', 'status': 'FILLED', 'executedQty': 0.01, 'avgPrice': '65000'}
